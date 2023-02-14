@@ -1,0 +1,1 @@
+In this lab I learned  how to build/create ransomware (for educational purposes). I also learned how to use a server to distribute ransomware. I also learned how to create a malware detection tool.
