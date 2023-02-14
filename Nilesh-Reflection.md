@@ -1,0 +1,1 @@
+I learnt a lot about how APIs are used and servers are used for distributing Ransomwares. I also learnt a lot about detection techniques and how easy it is to create an AI to do detection.
